@@ -1,0 +1,10 @@
+# Datasets and labels
+images/
+labeled_images/
+labels.csv
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
